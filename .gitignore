@@ -1,0 +1,9 @@
+cache
+download
+*.upx
+GoMusic.json
+GoMusic.exe
+GoMusic-linux
+GoMusic-linux-nofont
+icons_windows_amd64.syso
+*_test.go
